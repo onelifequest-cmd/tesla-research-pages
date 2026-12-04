@@ -9,4 +9,5 @@ Hosted on a free Render `*.onrender.com` subdomain so a report can be opened in 
 
 Current pages:
 
+- [Scores OS – Automatic Disputing](./scores-os-automatic-disputing.html)
 - [Adore Credit Enterprise](./adore-credit-enterprise.html)
