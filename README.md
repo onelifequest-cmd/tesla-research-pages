@@ -9,5 +9,7 @@ Hosted on a free Render `*.onrender.com` subdomain so a report can be opened in 
 
 Current pages:
 
+- [Business X-Ray — Marvin Jacobs, Milan Financial Solutions](./marvin-jacobs-37920f.html)
+- [Business X-Ray — Edna (Tampa)](./edna-a9ed54.html)
 - [Scores OS – Automatic Disputing](./scores-os-automatic-disputing.html)
 - [Adore Credit Enterprise](./adore-credit-enterprise.html)
