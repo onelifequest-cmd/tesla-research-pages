@@ -93,6 +93,10 @@ h2.title{font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-1px;m
 .hc-box{background:#fff;border:2px solid var(--gold);border-radius:3px;padding:40px;text-align:center;box-shadow:12px 12px var(--cream)}
 .hc-box h2{font-size:clamp(26px,3vw,38px);line-height:1.2;margin:0 auto 12px;max-width:760px}
 .hc-box p:last-child{margin:0;color:#4b514a;font-size:17px}
+.vidsec{padding:64px 0 16px}
+.vidtitle{margin-bottom:28px}
+.vidframe{position:relative;width:100%;max-width:1000px;aspect-ratio:16/9;background:var(--green);border:2px solid var(--gold);border-radius:16px;overflow:hidden;box-shadow:0 0 0 6px rgba(216,189,118,.16),0 0 36px rgba(225,199,126,.35),0 24px 60px rgba(25,35,29,.35)}
+.vidframe video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;background:var(--green)}
 footer{padding:34px 0 44px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
 footer p{margin:0 0 8px}
 @media(max-width:900px){
@@ -111,6 +115,7 @@ section{padding:56px 0}
 .lead{font-size:17px}
 .aside{padding:26px 22px;box-shadow:9px 9px var(--cream)}
 .humanband .wrap{gap:16px}.hb-icon{width:58px;height:58px;font-size:20px}.humanband p{font-size:17px}.hc-box{padding:26px 20px;box-shadow:6px 6px var(--cream)}.humancall{padding-bottom:56px}
+.vidsec{padding:44px 0 8px}.vidframe{border-radius:12px;box-shadow:0 0 0 4px rgba(216,189,118,.16),0 0 24px rgba(225,199,126,.3),0 14px 34px rgba(25,35,29,.3)}
 .prob{padding:20px;gap:14px}.pn{flex-basis:32px;height:32px;font-size:15px}.prob h3{font-size:19px}
 .mod{flex-direction:column;gap:8px;padding:22px;box-shadow:6px 6px var(--cream)}
 .num{font-size:34px}.mod h3{font-size:23px;line-height:1.25}
@@ -152,6 +157,11 @@ section{padding:56px 0}
 </div>
 </div>
 <div class="humanband"><div class="wrap"><span class="hb-icon">24/7</span><p><b>AI that is never on its own.</b> The AI is backed by a human support team of 10, at your disposal 24/7.</p></div></div>
+<section class="vidsec"><div class="wrap">
+<p class="eyebrow">Watch · 90 seconds</p>
+<h2 class="title vidtitle">See it working for All Access Consulting.</h2>
+<div class="vidframe"><video controls playsinline preload="metadata" poster="marvin-jacobs-explainer-f2093e-poster.jpg" width="1280" height="720"><source src="marvin-jacobs-explainer-f2093e.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+</div></section>
 
 <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
 <div class="wrap">
